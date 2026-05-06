@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+          <class name="com.bewakoof.tests.Hometest"></class>
+       
+        <class name="com.bewakoof.tests.Logintest"></class>
+         <class name="com.bewakoof.tests.Producttest"></class>
+          <class name="com.bewakoof.tests.Carttest"></class>
+            <class name="com.bewakoof.tests.Checkouttest"></class>
+             <class name="com.bewakoof.tests.Logouttest"></class>
+          
+    
+      
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

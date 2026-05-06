@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-05T21:21:38 IST" name="Suite" finished-at="2026-05-05T21:23:27 IST" duration-ms="109546">
+    <groups>
+    </groups>
+    <test started-at="2026-05-05T21:21:38 IST" name="Test" finished-at="2026-05-05T21:23:27 IST" duration-ms="109546">
+      <class name="com.bewakoof.tests.Carttest">
+        <test-method signature="addProductToCartTest()[pri:1, instance:com.bewakoof.tests.Carttest@24269709]" started-at="2026-05-05T21:23:04 IST" name="addProductToCartTest" finished-at="2026-05-05T21:23:14 IST" duration-ms="10063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartTest -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Carttest@24269709]" started-at="2026-05-05T21:23:14 IST" name="browserClose" finished-at="2026-05-05T21:23:14 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addProductToCartTest status=SUCCESS method=Carttest.addProductToCartTest()[pri:1, instance:com.bewakoof.tests.Carttest@24269709] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- com.bewakoof.tests.Carttest -->
+      <class name="com.bewakoof.tests.Producttest">
+        <test-method signature="verifyproductpage()[pri:1, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:24 IST" name="verifyproductpage" finished-at="2026-05-05T21:22:43 IST" duration-ms="19052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyproductpage -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:43 IST" name="browserClose" finished-at="2026-05-05T21:22:43 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyproductpage status=SUCCESS method=Producttest.verifyproductpage()[pri:1, instance:com.bewakoof.tests.Producttest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method signature="Verifyproductdetails()[pri:2, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:43 IST" name="Verifyproductdetails" finished-at="2026-05-05T21:22:53 IST" depends-on-methods="com.bewakoof.tests.Producttest.verifyproductpage" duration-ms="10162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Verifyproductdetails -->
+        <test-method signature="verifySizeSelection()[pri:3, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:53 IST" name="verifySizeSelection" finished-at="2026-05-05T21:22:53 IST" duration-ms="206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySizeSelection -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:53 IST" name="browserClose" finished-at="2026-05-05T21:22:53 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Verifyproductdetails status=SUCCESS method=Producttest.Verifyproductdetails()[pri:2, instance:com.bewakoof.tests.Producttest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:53 IST" name="browserClose" finished-at="2026-05-05T21:22:53 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifySizeSelection status=SUCCESS method=Producttest.verifySizeSelection()[pri:3, instance:com.bewakoof.tests.Producttest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method signature="verifyAddToCartButton()[pri:4, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:53 IST" name="verifyAddToCartButton" finished-at="2026-05-05T21:22:59 IST" duration-ms="6116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCartButton -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:59 IST" name="browserClose" finished-at="2026-05-05T21:22:59 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAddToCartButton status=SUCCESS method=Producttest.verifyAddToCartButton()[pri:4, instance:com.bewakoof.tests.Producttest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method signature="verifySortDropdown()[pri:5, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:22:59 IST" name="verifySortDropdown" finished-at="2026-05-05T21:23:04 IST" duration-ms="5070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortDropdown -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Producttest@7a8c8dcf]" started-at="2026-05-05T21:23:04 IST" name="browserClose" finished-at="2026-05-05T21:23:04 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifySortDropdown status=SUCCESS method=Producttest.verifySortDropdown()[pri:5, instance:com.bewakoof.tests.Producttest@7a8c8dcf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- com.bewakoof.tests.Producttest -->
+      <class name="com.bewakoof.tests.Logouttest">
+        <test-method signature="verifyCheckoutFlow()[pri:1, instance:com.bewakoof.tests.Logouttest@24aed80c]" started-at="2026-05-05T21:23:21 IST" name="verifyCheckoutFlow" finished-at="2026-05-05T21:23:26 IST" duration-ms="5841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutFlow -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Logouttest@24aed80c]" started-at="2026-05-05T21:23:26 IST" name="browserClose" finished-at="2026-05-05T21:23:26 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyCheckoutFlow status=SUCCESS method=Logouttest.verifyCheckoutFlow()[pri:1, instance:com.bewakoof.tests.Logouttest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- com.bewakoof.tests.Logouttest -->
+      <class name="com.bewakoof.tests.Logintest">
+        <test-method signature="VerifyLogin()[pri:1, instance:com.bewakoof.tests.Logintest@fbd1f6]" started-at="2026-05-05T21:21:44 IST" name="VerifyLogin" finished-at="2026-05-05T21:22:02 IST" duration-ms="18306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyLogin -->
+        <test-method signature="verifyloginreal()[pri:2, instance:com.bewakoof.tests.Logintest@fbd1f6]" started-at="2026-05-05T21:22:02 IST" name="verifyloginreal" finished-at="2026-05-05T21:22:24 IST" duration-ms="21586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyloginreal -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Logintest@fbd1f6]" started-at="2026-05-05T21:22:02 IST" name="browserClose" finished-at="2026-05-05T21:22:02 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=VerifyLogin status=SUCCESS method=Logintest.VerifyLogin()[pri:1, instance:com.bewakoof.tests.Logintest@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Logintest@fbd1f6]" started-at="2026-05-05T21:22:24 IST" name="browserClose" finished-at="2026-05-05T21:22:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyloginreal status=SUCCESS method=Logintest.verifyloginreal()[pri:2, instance:com.bewakoof.tests.Logintest@fbd1f6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- com.bewakoof.tests.Logintest -->
+      <class name="com.bewakoof.tests.Checkouttest">
+        <test-method signature="verifyCheckoutFlow()[pri:1, instance:com.bewakoof.tests.Checkouttest@2aceadd4]" started-at="2026-05-05T21:23:15 IST" name="verifyCheckoutFlow" finished-at="2026-05-05T21:23:21 IST" duration-ms="6095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutFlow -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Checkouttest@2aceadd4]" started-at="2026-05-05T21:23:21 IST" name="browserClose" finished-at="2026-05-05T21:23:21 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyCheckoutFlow status=SUCCESS method=Checkouttest.verifyCheckoutFlow()[pri:1, instance:com.bewakoof.tests.Checkouttest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+      </class> <!-- com.bewakoof.tests.Checkouttest -->
+      <class name="com.bewakoof.tests.Hometest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.bewakoof.tests.Hometest@2cd76f31]" started-at="2026-05-05T21:21:38 IST" name="setUp" finished-at="2026-05-05T21:21:41 IST" duration-ms="3649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyhomepage()[pri:0, instance:com.bewakoof.tests.Hometest@2cd76f31]" started-at="2026-05-05T21:21:41 IST" name="verifyhomepage" finished-at="2026-05-05T21:21:44 IST" duration-ms="2362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyhomepage -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:com.bewakoof.tests.Hometest@2cd76f31]" started-at="2026-05-05T21:21:44 IST" name="browserClose" finished-at="2026-05-05T21:21:44 IST" duration-ms="25" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyhomepage status=SUCCESS method=Hometest.verifyhomepage()[pri:0, instance:com.bewakoof.tests.Hometest@2cd76f31] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.bewakoof.tests.Hometest@2cd76f31]" started-at="2026-05-05T21:23:26 IST" name="teardown" finished-at="2026-05-05T21:23:27 IST" duration-ms="756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.bewakoof.tests.Hometest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
